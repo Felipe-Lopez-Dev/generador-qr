@@ -1,0 +1,8 @@
+from qrcode.constants import ERROR_CORRECT_L, ERROR_CORRECT_M, ERROR_CORRECT_Q, ERROR_CORRECT_H
+
+ERROR_MAP = {
+    "L (7%)": ERROR_CORRECT_L,
+    "M (15%)": ERROR_CORRECT_M,
+    "Q (25%)": ERROR_CORRECT_Q,
+    "H (30%)": ERROR_CORRECT_H,
+}
